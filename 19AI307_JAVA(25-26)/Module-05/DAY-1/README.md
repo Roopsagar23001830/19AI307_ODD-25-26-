@@ -17,8 +17,8 @@ To write character data into a file using the FileWriter class in Java.
  ```
 /*
 Program to implement a InputStreamReader using Java
-Developed by: PRIDEESH M
-RegisterNumber: 212223040154
+Developed by: Roop Sagar S L
+RegisterNumber: 212223040175
 */
 ```
 
