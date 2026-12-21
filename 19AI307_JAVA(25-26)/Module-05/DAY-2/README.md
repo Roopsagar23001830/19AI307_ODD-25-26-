@@ -21,8 +21,8 @@ To demonstrate string compression and decompression using ByteArrayOutputStream,
  ```
 /*
 Program to implement a Serialization and Deserialization using Java
-Developed by: PRIDEESH M
-RegisterNumber: 212223040154
+Developed by: Roop Sagar S L
+RegisterNumber: 212223040175
 */
 ```
 
