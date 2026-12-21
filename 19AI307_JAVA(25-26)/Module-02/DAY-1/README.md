@@ -30,8 +30,8 @@ To create a Java class Car with attributes brand, model, and year, and display t
  ```
 /*
 Program to implement a Class and Objects using Java
-Developed by: PRIDEESH M
-RegisterNumber: 212223040154
+Developed by: Roop Sagar S L
+RegisterNumber: 212223040175
 */
 ```
 
