@@ -31,8 +31,8 @@ To demonstrate the use of a synchronized block for safely swapping two integer v
  ```
 /*
 Program to implement a Synchronization concept using Java
-Developed by: PRIDEESH M
-RegisterNumber: 212223040154
+Developed by: Roop Sagar S L
+RegisterNumber: 212223040175
 */
 ```
 
